@@ -99,8 +99,8 @@ RUN git config --global user.name "mr agent"
 # 0) Clone the problems repository
 # For private repos, pass GITHUB_TOKEN as build arg
 ARG GITHUB_TOKEN
-ARG REPO_URL=https://github.com/hud-evals/example-verilog-codebase.git
-ENV random=random6
+ARG REPO_URL=https://github.com/Shelby-dotcom/csr_regfile_with_axi_lite.git
+ENV random=random14
 RUN cd /home/ubuntu && \
     if [ -n "$GITHUB_TOKEN" ]; then \
         git clone https://${GITHUB_TOKEN}@${REPO_URL#https://} example-verilog-codebase; \
